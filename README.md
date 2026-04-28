@@ -2,6 +2,20 @@
 
 React landing page for Lumina Law, built with Vite and Tailwind CSS. The page is split into focused landing-section components and is ready to deploy to GitHub Pages with GitHub Actions.
 
+[![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white&style=flat-square)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite&logoColor=white&style=flat-square)](https://vitejs.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38bdf8?logo=tailwindcss&logoColor=white&style=flat-square)](https://tailwindcss.com)
+[![Deploy](https://github.com/fiks9/Lumina-Law/actions/workflows/deploy.yml/badge.svg)](https://github.com/fiks9/Lumina-Law/actions/workflows/deploy.yml)
+[![Live Site](https://img.shields.io/badge/Live-fiks9.github.io%2FLumina--Law-fed000?style=flat-square)](https://fiks9.github.io/Lumina-Law/)
+
+## 🌐 Live Demo
+<a href="https://fiks9.github.io/Lumina-Law/" target="_blank">
+  <img src="https://api.microlink.io/?url=https://fiks9.github.io/Lumina-Law/&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=800" alt="Lumina Law live preview — click to open the site" width="100%" />
+</a>
+
+### [🌐 &nbsp;View Live Demo →](https://fiks9.github.io/Lumina-Law/)
+
+
 ## Tech Stack
 
 - React 19
